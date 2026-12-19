@@ -1,0 +1,25 @@
+# Runtime databases, original footage, previews and local backups
+/data/
+/uploads/
+/backups/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.csv
+*.mp4
+*.webm
+!samples/*.webm
+
+# Local configuration and Python environment
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

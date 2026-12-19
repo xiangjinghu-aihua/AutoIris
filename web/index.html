@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>车瞳 AutoIris · 车联网预警平台</title><link rel="stylesheet" href="style.css"><link rel="icon" href="logo.svg"></head>
+<body><header><div class="frame bar">
+<a class="brand" href="#home"><img src="logo.svg" alt=""><strong>车瞳</strong><b>AutoIris</b></a>
+<nav></nav><div class="profile"><button id="bell" aria-label="查看未读预警"></button><span class="avatar"></span><b>管理员</b></div>
+</div></header>
+<main class="frame"><div class="heading"><h1></h1><span id="sync"></span><div class="actions"><label class="zone"><i data-i="layers"></i><select id="zone" aria-label="数据区"><option value="demo">演示数据</option><option value="live">实际接入</option></select><i data-i="down"></i></label><button class="primary" id="upload"><i data-i="upload"></i>上报影像</button></div></div>
+<section id="view"></section>
+<footer>车瞳 AutoIris · 北京邮电大学雏雁计划 <span>仅用于辅助取证与人工复核</span></footer></main>
+<dialog><div class="dialoghead"><h2></h2><button aria-label="关闭" id="close"><i data-i="x"></i></button></div><div id="body"></div></dialog><div id="toast" role="status"></div>
+<script src="map.js"></script><script src="app.js"></script></body></html>
